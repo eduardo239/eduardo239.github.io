@@ -80,23 +80,23 @@ const PROJECTS = [
   },
   {
     title: "Rabisco",
-    type: "localapp",
+    type: "winapp",
     status: "online",
     year: 2026,
     description:
       "Notas adesivas nativas para Windows 11, feitas com WinUI 3 + Windows App SDK (C# / .NET 10) e SQLite.",
-    tags: ["C#", "windows 11", "sqlite"],
+    tags: ["C#", "windows 11", "dotnet", "wpf"],
     links: [{ label: "github", url: "https://github.com/eduardo239/rabisco" }],
   },
   {
-    title: "CookieJar",
-    type: "extension",
+    title: "Anotado",
+    type: "winapp",
     status: "wip",
     year: 2026,
     description:
-      "Inspeciona e limpa cookies por domínio, com regras automáticas por site.",
-    tags: ["webextensions", "privacy"],
-    links: [{ label: "github", url: "https://github.com/seuuser/cookiejar" }],
+      "Editor de texto para Windows, feito com C# / WPF (.NET 10). Não depende de nenhuma biblioteca paga.",
+    tags: ["C#", "windows 11", "wpf"],
+    links: [{ label: "github", url: "https://github.com/eduardo239/anotado" }],
   },
   {
     title: "portscan-lite",
