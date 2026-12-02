@@ -79,17 +79,14 @@ const PROJECTS = [
     ],
   },
   {
-    title: "NeonNotes",
-    type: "webapp",
+    title: "Rabisco",
+    type: "localapp",
     status: "online",
     year: 2026,
     description:
-      "Web app de notas em markdown, offline-first, com atalhos de teclado estilo vim.",
-    tags: ["pwa", "typescript", "indexeddb"],
-    links: [
-      { label: "demo", url: "https://seuuser.github.io/neonnotes" },
-      { label: "github", url: "https://github.com/seuuser/neonnotes" },
-    ],
+      "Notas adesivas nativas para Windows 11, feitas com WinUI 3 + Windows App SDK (C# / .NET 10) e SQLite.",
+    tags: ["C#", "windows 11", "sqlite"],
+    links: [{ label: "github", url: "https://github.com/eduardo239/rabisco" }],
   },
   {
     title: "CookieJar",
