@@ -127,13 +127,14 @@ const PROJECTS = [
     ],
   },
   {
-    title: "deploy-bot",
-    type: "bot",
+    title: "Learnd",
+    type: "doc",
     status: "online",
-    year: 2025,
-    description:
-      "Bot de Discord que avisa quando um deploy termina e mostra o diff do commit.",
-    tags: ["node", "discord", "webhooks"],
-    links: [{ label: "github", url: "https://github.com/seuuser/deploy-bot" }],
+    year: 2026,
+    description: "Plataforma de aprendizado com foco em várias áreas.",
+    tags: ["doc", "ti", "markdown", "pdf"],
+    links: [
+      { label: "github", url: "https://github.com/eduardo239/learn-ops" },
+    ],
   },
 ];
