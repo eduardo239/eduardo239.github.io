@@ -114,15 +114,16 @@ const PROJECTS = [
     ],
   },
   {
-    title: "Pixel Budget",
+    title: "ParView",
     type: "webapp",
-    status: "archived",
-    year: 2024,
+    status: "online",
+    year: 2026,
     description:
-      "Controle de gastos mensais com gráficos e importação de CSV do banco.",
-    tags: ["react", "charts", "csv"],
+      "Open Parquet, Avro, ORC, Arrow, NetCDF, Excel and more — right in your browser. Nothing is ever sent to a server.",
+    tags: ["react", "typescript", "webassembly"],
     links: [
-      { label: "github", url: "https://github.com/seuuser/pixel-budget" },
+      { label: "demo", url: "https://eduardo239.com/parview/" },
+      { label: "github", url: "https://github.com/eduardo239/parview" },
     ],
   },
   {
