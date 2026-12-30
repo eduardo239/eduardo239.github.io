@@ -6,6 +6,8 @@
 const PROFILE = {
   name: "eduardo239",
   handle: "seuuser",
+  // Usuário usado para montar os links `github` dos projetos
+  github: "eduardo239",
   // Frases que aparecem digitadas abaixo do nome (em loop)
   roles: ["dev full-stack", "extensions dev", "cloud computing"],
   bio: "Construo ferramentas pequenas que resolvem problemas reais. Abaixo está tudo que já saiu do meu terminal.",
@@ -26,112 +28,146 @@ const TYPES = {
   cli: { label: "cli", tag: "CLI", color: "#39ff88" },
   lib: { label: "libs", tag: "LIB", color: "#f5e663" },
   bot: { label: "bots", tag: "BOT", color: "#ff8a3d" },
+  winapp: { label: "windows", tag: "WIN", color: "#4d9dff" },
+  theme: { label: "temas", tag: "THM", color: "#b388ff" },
 };
 
 /* Lista de projetos (aparecem nesta ordem).
- * status: 'online' | 'wip' | 'archived'
- * links:  quantos quiser — { label, url } */
+ * Incluir: copie o modelo abaixo para dentro da lista. Remover: apague o bloco.
+ *
+ *  {
+ *    title: "Meu Projeto",
+ *    type: "webapp",              // chave de TYPES
+ *    year: 2026,
+ *    description: "O que ele faz.",
+ *    tags: ["react", "typescript"],
+ *    github: "meu-repo",          // só o nome do repositório (ou URL completa)
+ *  },
+ *
+ * Opcionais:
+ *  status: "wip" | "archived"     (sem status = "online")
+ *  demo, firefox, chrome: "https://..."
+ *  links: [{ label, url }]        (qualquer outro link) */
 const PROJECTS = [
   {
     title: "Password Generator",
     type: "extension",
-    status: "online",
     year: 2026,
-    description:
-      "Extensão Firefox/Chrome que salva e restaura grupos de abas com um atalho. Sincroniza via storage do navegador.",
+    description: "Gera uma senha aleatória e forte e copia para a área de transferência com um clique.",
     tags: ["webextensions", "javascript", "firefox", "chrome"],
-    links: [
-      {
-        label: "github",
-        url: "https://github.com/eduardo239/extension-password-generator",
-      },
-      {
-        label: "firefox",
-        url: "https://addons.mozilla.org/en-US/firefox/addon/one-click-password-generator/",
-      },
-      {
-        label: "chrome",
-        url: "https://chromewebstore.google.com/detail/one-click-password-genera/mibmfmhmcdacfcikmbimkookmdffkjdi?hl=pt-BR&authuser=0",
-      },
-    ],
+    github: "keyfall",
+    firefox: "https://addons.mozilla.org/en-US/firefox/addon/one-click-password-generator/",
+    chrome: "https://chromewebstore.google.com/detail/one-click-password-genera/mibmfmhmcdacfcikmbimkookmdffkjdi?hl=pt-BR&authuser=0",
   },
   {
     title: "Youtube Auto Theater",
     type: "extension",
-    status: "online",
     year: 2026,
-    description:
-      "Generate a strong random password and copy it to your clipboard in one click.",
+    description: "Ativa o modo teatro do YouTube automaticamente e recolhe o chat das transmissões ao vivo.",
     tags: ["webextensions", "javascript", "firefox", "chrome"],
-    links: [
-      {
-        label: "github",
-        url: "https://github.com/eduardo239/youtube-auto-theater",
-      },
-      {
-        label: "firefox",
-        url: "https://addons.mozilla.org/en-US/firefox/addon/youtube-auto-theater/",
-      },
-      {
-        label: "chrome",
-        url: "https://chromewebstore.google.com/detail/youtube-auto-theater/ifklmbiafhbeimgkldikeebjipifolca?authuser=0&hl=pt-BR",
-      },
-    ],
+    github: "auto-theater",
+    firefox: "https://addons.mozilla.org/en-US/firefox/addon/youtube-auto-theater/",
+    chrome: "https://chromewebstore.google.com/detail/youtube-auto-theater/ifklmbiafhbeimgkldikeebjipifolca?authuser=0&hl=pt-BR",
   },
   {
     title: "Rabisco",
     type: "winapp",
-    status: "online",
     year: 2026,
-    description:
-      "Notas adesivas nativas para Windows 11, feitas com WinUI 3 + Windows App SDK (C# / .NET 10) e SQLite.",
+    description: "Notas adesivas nativas para Windows 11, feitas com WinUI 3 + Windows App SDK (C# / .NET 10) e SQLite.",
     tags: ["C#", "windows 11", "dotnet", "wpf"],
-    links: [{ label: "github", url: "https://github.com/eduardo239/rabisco" }],
+    github: "rabisco",
   },
   {
     title: "Anotado",
     type: "winapp",
     status: "wip",
     year: 2026,
-    description:
-      "Editor de texto para Windows, feito com C# / WPF (.NET 10). Não depende de nenhuma biblioteca paga.",
+    description: "Editor de texto para Windows, feito com C# / WPF (.NET 10). Não depende de nenhuma biblioteca paga.",
     tags: ["C#", "windows 11", "wpf"],
-    links: [{ label: "github", url: "https://github.com/eduardo239/anotado" }],
-  },
-  {
-    title: "portscan-lite",
-    type: "cli",
-    status: "online",
-    year: 2025,
-    description:
-      "Scanner de portas minimalista para a própria rede local, com saída colorida e export em JSON.",
-    tags: ["python", "networking", "cli"],
-    links: [
-      { label: "github", url: "https://github.com/seuuser/portscan-lite" },
-    ],
+    github: "anotado",
   },
   {
     title: "ParView",
     type: "webapp",
-    status: "online",
     year: 2026,
-    description:
-      "Open Parquet, Avro, ORC, Arrow, NetCDF, Excel and more — right in your browser. Nothing is ever sent to a server.",
+    description: "Open Parquet, Avro, ORC, Arrow, NetCDF, Excel and more — right in your browser. Nothing is ever sent to a server.",
     tags: ["react", "typescript", "webassembly"],
-    links: [
-      { label: "demo", url: "https://eduardo239.com/parview/" },
-      { label: "github", url: "https://github.com/eduardo239/parview" },
-    ],
+    demo: "https://eduardo239.com/parview/",
+    github: "parview",
   },
   {
-    title: "Learnd",
-    type: "doc",
-    status: "online",
+    title: "TerraFlow",
+    type: "webapp",
     year: 2026,
-    description: "Plataforma de aprendizado com foco em várias áreas.",
-    tags: ["doc", "ti", "markdown", "pdf"],
-    links: [
-      { label: "github", url: "https://github.com/eduardo239/learn-ops" },
-    ],
+    description: "Construtor visual de módulos Terraform que roda no navegador: escolha recursos, veja o diagrama das conexões e baixe o módulo pronto.",
+    tags: ["react", "typescript", "terraform"],
+    demo: "https://eduardo239.com/terraflow/",
+    github: "terraflow",
+  },
+  {
+    title: "PodGraph",
+    type: "webapp",
+    year: 2026,
+    description: "Mapa da infraestrutura em torno de um cluster Kubernetes (GKE, EKS, AKS ou outro), 100% no navegador.",
+    tags: ["react", "typescript", "kubernetes"],
+    demo: "https://eduardo239.com/podgraph/",
+    github: "podgraph",
+  },
+  {
+    title: "Relevo UI",
+    type: "lib",
+    year: 2026,
+    description: "Design system 3D para React, com mais de 40 componentes que saltam da tela e afundam ao toque.",
+    tags: ["react", "typescript", "design system"],
+    demo: "https://eduardo239.com/relevo-ui/",
+    github: "relevo-ui",
+  },
+  {
+    title: "Canary",
+    type: "extension",
+    year: 2026,
+    description: "Extensão para VS Code que analisa as dependências do projeto e aponta vulnerabilidades no editor, usando a base OSV.dev.",
+    tags: ["vscode", "typescript", "segurança"],
+    github: "canary9",
+  },
+  {
+    title: "ReqLab",
+    type: "winapp",
+    year: 2026,
+    description: "Cliente de API para desktop Windows, com tema escuro e requisições HTTP feitas em Rust.",
+    tags: ["tauri", "rust", "react", "typescript"],
+    github: "reqlab3",
+  },
+  {
+    title: "Neon Kiroshi",
+    type: "extension",
+    year: 2026,
+    description: "Temas escuros para VS Code inspirados na interface de Cyberpunk 2077.",
+    tags: ["vscode", "tema", "cyberpunk"],
+    github: "neon-kiroshi",
+  },
+  {
+    title: "Digg",
+    type: "webapp",
+    year: 2026,
+    description: "Consulta registros DNS em vários resolvers ao mesmo tempo e compara respostas e tempos, direto do navegador.",
+    tags: ["react", "javascript", "dns"],
+    github: "digg",
+  },
+  {
+    title: "Cartly",
+    type: "webapp",
+    year: 2025,
+    description: "Front-end de e-commerce em que cada produto é uma carta: catálogo, sacola, perfil e painel admin, com dados fictícios.",
+    tags: ["react", "typescript", "tailwind"],
+    github: "cartly",
+  },
+  {
+    title: "COS Retro 80",
+    type: "theme",
+    year: 2026,
+    description: "Tema dos anos 80 para CachyOS com KDE Plasma 6: fósforo verde, pixel art e janelas no espírito do Workbench.",
+    tags: ["linux", "kde plasma", "python"],
+    github: "cachyos-theme-retro80",
   },
 ];

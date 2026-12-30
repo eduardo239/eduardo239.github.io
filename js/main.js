@@ -95,12 +95,23 @@
     return state.query.split(/\s+/).every((w) => hay.includes(w));
   }
 
+  // Atalhos de link aceitos em cada projeto, na ordem em que aparecem no card.
+  const LINK_KEYS = ['demo', 'github', 'firefox', 'chrome'];
+
+  function projectLinks(p) {
+    const short = LINK_KEYS.filter((k) => p[k]).map((k) => {
+      const isRepoName = k === 'github' && !/^https?:/i.test(p[k]);
+      return { label: k, url: isRepoName ? `https://github.com/${PROFILE.github}/${p[k]}` : p[k] };
+    });
+    return short.concat(p.links || []);
+  }
+
   function cardHTML(p, i) {
     const type = TYPES[p.type] || { tag: String(p.type || '???').toUpperCase().slice(0, 3), color: '#00f0ff' };
     const idx = '0x' + (PROJECTS.indexOf(p) + 1).toString(16).toUpperCase().padStart(2, '0');
     const status = STATUS[p.status] ? p.status : 'online';
     const tags = (p.tags || []).map((t) => `<li>${esc(t)}</li>`).join('');
-    const links = (p.links || []).map(linkHTML).join('');
+    const links = projectLinks(p).map(linkHTML).join('');
 
     return `
       <article class="card" style="--accent:${esc(type.color)};--i:${i}">

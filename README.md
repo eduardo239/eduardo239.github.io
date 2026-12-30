@@ -8,19 +8,20 @@ Tudo fica em [`js/projects.js`](js/projects.js):
 
 - `PROFILE` — nome, handle, frases digitadas, bio, links.
 - `TYPES` — categorias (extensão, web app, cli…), com tag e cor de destaque.
-- `PROJECTS` — a lista de projetos:
+- `PROJECTS` — a lista de projetos. Para incluir, adicione um bloco; para remover, apague-o:
 
 ```js
 {
   title: 'Meu Projeto',
   type: 'extension',          // chave de TYPES
-  status: 'online',           // 'online' | 'wip' | 'archived'
   year: 2026,
   description: 'O que ele faz.',
   tags: ['javascript', 'firefox'],
-  links: [{ label: 'github', url: 'https://github.com/...' }],
+  github: 'meu-repo',         // nome do repositório ou URL completa
 }
 ```
+
+Opcionais: `status` (`'wip'` ou `'archived'`; o padrão é `'online'`), `demo`, `firefox`, `chrome` (URLs) e `links: [{ label, url }]` para qualquer outro link.
 
 ## Rodar localmente
 
