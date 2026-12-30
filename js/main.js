@@ -96,7 +96,7 @@
   }
 
   // Atalhos de link aceitos em cada projeto, na ordem em que aparecem no card.
-  const LINK_KEYS = ['demo', 'github', 'firefox', 'chrome'];
+  const LINK_KEYS = ['demo', 'github', 'firefox', 'chrome', 'vscode'];
 
   function projectLinks(p) {
     const short = LINK_KEYS.filter((k) => p[k]).map((k) => {

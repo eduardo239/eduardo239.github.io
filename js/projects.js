@@ -46,7 +46,7 @@ const TYPES = {
  *
  * Opcionais:
  *  status: "wip" | "archived"     (sem status = "online")
- *  demo, firefox, chrome: "https://..."
+ *  demo, firefox, chrome, vscode: "https://..."
  *  links: [{ label, url }]        (qualquer outro link) */
 const PROJECTS = [
   {
@@ -129,6 +129,7 @@ const PROJECTS = [
     description: "Extensão para VS Code que analisa as dependências do projeto e aponta vulnerabilidades no editor, usando a base OSV.dev.",
     tags: ["vscode", "typescript", "segurança"],
     github: "canary9",
+    vscode: "https://marketplace.visualstudio.com/items?itemName=eduardo239.canary9",
   },
   {
     title: "ReqLab",
@@ -145,6 +146,7 @@ const PROJECTS = [
     description: "Temas escuros para VS Code inspirados na interface de Cyberpunk 2077.",
     tags: ["vscode", "tema", "cyberpunk"],
     github: "neon-kiroshi",
+    vscode: "https://marketplace.visualstudio.com/items?itemName=eduardo239.neon-kiroshi",
   },
   {
     title: "Digg",

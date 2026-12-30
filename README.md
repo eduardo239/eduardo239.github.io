@@ -21,7 +21,7 @@ Tudo fica em [`js/projects.js`](js/projects.js):
 }
 ```
 
-Opcionais: `status` (`'wip'` ou `'archived'`; o padrão é `'online'`), `demo`, `firefox`, `chrome` (URLs) e `links: [{ label, url }]` para qualquer outro link.
+Opcionais: `status` (`'wip'` ou `'archived'`; o padrão é `'online'`), `demo`, `firefox`, `chrome`, `vscode` (URLs) e `links: [{ label, url }]` para qualquer outro link.
 
 ## Rodar localmente
 
