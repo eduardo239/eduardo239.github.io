@@ -33,7 +33,7 @@ python3 -m http.server 8000
 
 ## Publicar no GitHub Pages
 
-1. Crie um repositório (ex.: `seuuser.github.io` para ficar na raiz do domínio).
+1. Crie um repositório (ex.: `eduardo239.github.io` para ficar na raiz do domínio).
 2. Envie estes arquivos para a branch `main`.
 3. Em **Settings → Pages**, escolha **Deploy from a branch** → `main` / `/ (root)`.
 
